@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muhammad Ibrahim – Computer Science Student</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#0E1220; --surface:#161C30; --line:#26304D;
+  --text:#E8EBF5; --muted:#9AA4C2; --accent:#8EA2FF; --accent-ink:#0E1220;
+  --font:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);font-size:1.0625rem;line-height:1.6}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.5rem 0}
+nav .logo{font-weight:800;text-decoration:none}
+nav ul{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0}
+nav ul a{color:var(--muted);text-decoration:none}
+nav ul a:hover{color:var(--text)}
+.page1{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+.page2{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-evenly}
+.page3{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between}
+.page3 .mid{flex:1;display:flex;flex-direction:column;justify-content:space-evenly}
+.goals{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))}
+.goals div{background:var(--surface);border:1px solid var(--line);border-radius:.9rem;padding:1.5rem}
+.goals h3{margin:0 0 .4rem;font-size:1.1rem}
+.goals p{margin:0;color:var(--muted)}
+.page2 section{flex:1;display:flex;flex-direction:column;justify-content:center}
+.page2 section:first-child{border-top:0}
+.hero{flex:1;display:flex;flex-direction:column;justify-content:center;padding:2rem 0 4rem}
+.hero h1{font-size:clamp(3rem,11vw,8rem);line-height:.95;letter-spacing:-.04em;font-weight:800;margin:0 0 2rem}
+.hero h1 span{display:block;color:transparent;-webkit-text-stroke:1.5px var(--accent)}
+.hero p{max-width:38rem;color:var(--muted);font-size:1.2rem;margin:0 0 2rem}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:600;padding:.8rem 1.4rem;border-radius:.6rem;text-decoration:none}
+.btn.ghost{background:none;color:var(--text);border:1px solid var(--line);margin-left:.5rem}
+.btn:hover{filter:brightness(1.1)}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+h2{font-size:1.75rem;letter-spacing:-.02em;margin:0 0 1.5rem}
+.about{max-width:40rem;color:var(--muted)}
+.skills{display:flex;gap:.75rem;flex-wrap:wrap}
+.skills span{border:1px solid var(--line);background:var(--surface);padding:.6rem 1.2rem;border-radius:2rem;font-weight:600}
+.projects{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+.projects article{background:var(--surface);border:1px solid var(--line);border-radius:.9rem;padding:1.5rem}
+.projects h3{margin:0 0 .5rem;font-size:1.2rem}
+.projects p{margin:0;color:var(--muted)}
+.edu{border-left:3px solid var(--accent);padding-left:1.25rem}
+.edu h3{margin:0}
+.edu p{margin:.25rem 0 0;color:var(--muted)}
+.contact a{font-size:clamp(1.2rem,4.5vw,2rem);font-weight:600;word-break:break-all}
+footer{padding:2rem 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:no-preference){.hero h1{animation:rise .8s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(16px)}}}
+@media (max-width:30rem){nav ul{gap:1rem}.btn.ghost{margin:.5rem 0 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="page1">
+  <nav>
+    <a class="logo" href="#top">MI</a>
+    <ul><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul>
+  </nav>
+
+  <header class="hero" id="top">
+    <h1>Muhammad <span>Ibrahim</span></h1>
+    <p>Computer science student who builds things with code. Looking for an internship to work on real projects.</p>
+    <a class="btn" href="#projects">See my projects</a><a class="btn ghost" href="#contact">Get in touch</a>
+  </header>
+  </div>
+
+  <div class="page2">
+  <section id="about">
+    <h2>About me</h2>
+    <p class="about">I’m a computer science student who loves building things with code. I’m interested in web development and problem solving, and I enjoy learning new technologies. I’m currently looking for internships where I can grow my skills and work on real projects.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills"><span>Python</span><span>CSS</span></div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <article><h3>Calculator App</h3><p>A simple calculator built with Python that handles basic math operations.</p></article>
+      <article><h3>Personal Website</h3><p>A small website styled with CSS to showcase my interests and hobbies.</p></article>
+      <article><h3>To-Do List</h3><p>A program that lets users add, remove, and mark tasks as done.</p></article>
+    </div>
+  </section>
+
+  </div>
+
+  <div class="page3">
+  <div class="mid">
+  <section id="education" style="border-top:0">
+    <h2>Education</h2>
+    <div class="edu"><h3>Air University</h3><p>Computer Science, first-semester student</p></div>
+  </section>
+
+  <section id="goals">
+    <h2>What I’m looking for</h2>
+    <div class="goals">
+      <div><h3>Internships</h3><p>Opportunities to grow my skills and work on real projects.</p></div>
+      <div><h3>Web development</h3><p>Building websites and learning how the web works.</p></div>
+      <div><h3>New technologies</h3><p>Learning new tools and solving problems with code.</p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <a href="mailto:muhammadibrahim321@gmail.com">muhammadibrahim321@gmail.com</a>
+  </section>
+  </div>
+
+  <footer>© 2026 Muhammad Ibrahim</footer>
+  </div>
+</div>
+</body>
+</html>
